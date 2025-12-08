@@ -83,7 +83,7 @@ public class JmsAmqp implements ChallengeResponse {
     @Override
     public X509Certificate[] getWebserverCertificateChain() throws Exception
     {
-        return encryptedMessage.getWebserverCertificateChain();
+        return encryptedMessage.getCertificateChain();
     }
     
     @Override
